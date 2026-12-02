@@ -6,7 +6,7 @@ import TestimonialHighlightSkip from "@/components/sections/testimonial/Testimon
 import FaqHighlightRows from "@/components/sections/faq/FaqHighlightRows";
 import CtaCheckerFlag from "@/components/sections/statement/CtaCheckerFlag";
 
-const HERO_VW_TYPE3_URL = "https://storage.googleapis.com/webild/users/user_3Mm2znDqcOnmWNNsayzwhIwcnAa/uploaded-1796198969671-uff0uo78.jpg";
+const HERO_VW_TYPE3_URL = "https://storage.googleapis.com/webild/users/user_3Mm2znDqcOnmWNNsayzwhIwcnAa/uploaded-1796201598853-2ppr709w.jpg";
 
 export default function HomePage() {
   return (
