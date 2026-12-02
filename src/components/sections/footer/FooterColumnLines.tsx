@@ -52,9 +52,15 @@ const FooterColumnLines = ({ brand, logoSrc, columns, credit, legalLinks = [], a
         className="relative mx-auto flex w-[var(--container)] flex-col gap-[clamp(3.5rem,10vw,10rem)] pb-[clamp(1.5rem,3vw,2rem)] pt-[var(--section-space)]"
       >
         <div className="grid gap-[clamp(2.5rem,6vw,3rem)] lg:grid-cols-[1fr_auto] lg:gap-x-[var(--gap)]">
-          <a href="#" aria-label={brand} className="flex min-w-0 items-start">
+          <a href="#" aria-label={brand} className="flex min-w-0 items-center gap-3 group">
             {logoSrc ? (
-              <Media src={logoSrc} alt={brand} decoding="async" loading="lazy" className="h-[clamp(1.25rem,1.7vw,1.5rem)] w-auto object-contain" />
+              <div className="flex items-center gap-3.5">
+                <Media src={logoSrc} alt={brand} decoding="async" loading="lazy" className="h-14 w-14 rounded-full border-2 border-[#ff2a85] object-cover shadow-md transition-transform duration-300 group-hover:scale-105" />
+                <div className="flex flex-col">
+                  <span className="font-[family-name:var(--font-heading)] text-[length:var(--text-h2)] uppercase leading-none tracking-wide text-foreground">{brand}</span>
+                  <span className="text-[length:var(--text-small)] text-muted-foreground mt-1">Classic Air-Cooled VW Garage • Est. 2014</span>
+                </div>
+              </div>
             ) : (
               <p className="font-[family-name:var(--font-heading)] text-[length:var(--text-h3)] uppercase leading-none [overflow-wrap:anywhere]">{brand}</p>
             )}

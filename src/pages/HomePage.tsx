@@ -6,6 +6,8 @@ import TestimonialHighlightSkip from "@/components/sections/testimonial/Testimon
 import FaqHighlightRows from "@/components/sections/faq/FaqHighlightRows";
 import CtaCheckerFlag from "@/components/sections/statement/CtaCheckerFlag";
 
+const HERO_VW_TYPE3_URL = "https://storage.googleapis.com/webild/users/user_3Mm2znDqcOnmWNNsayzwhIwcnAa/uploaded-1796198969671-uff0uo78.jpg";
+
 export default function HomePage() {
   return (
     <>
@@ -23,11 +25,15 @@ export default function HomePage() {
               label: "Air-Cooled"
             }
           ]}
-          imageSrc="https://img.b2bpic.net/free-photo/close-up-car-engine_1170-1511.jpg"
-          imageAlt="close up of car engine"
+          imageSrc={HERO_VW_TYPE3_URL}
+          imageAlt="Burgundy VW Type 3 Fastback classic air-cooled car at South City Customs"
           primaryButton={{
             text: "Book a service",
             href: "#cta-checker-flag-1"
+          }}
+          secondaryButton={{
+            text: "Call the shop",
+            href: "tel:0295550192"
           }}
         />
       </div>
@@ -52,12 +58,12 @@ export default function HomePage() {
           }}
           photos={[
             {
-              imageSrc: "https://img.b2bpic.net/free-photo/young-hipster-girl-jeans-jacket-head-scarf-tire-fitting-zone_627829-9503.jpg",
-              imageAlt: "Young hipster girl in jeans jacket and head scarf at tire fitting zone"
+              imageSrc: "photo://classic VW Type 3 Squareback garage workshop",
+              imageAlt: "Classic Volkswagen Type 3 in South City Customs garage"
             },
             {
-              imageSrc: "https://img.b2bpic.net/free-photo/two-bearded-brutal-mechanics-repair-car-lift-garage-repairing-car-suspension-service-station_613910-6641.jpg",
-              imageAlt: "two mechanics working on car suspension"
+              imageSrc: "photo://vintage VW Beetle air cooled flat four engine rebuild",
+              imageAlt: "Air-cooled flat-four engine rebuild in progress"
             }
           ]}
         />
@@ -72,56 +78,56 @@ export default function HomePage() {
               description: "Full teardowns, machining, and precision assemblies for all air-cooled flat-fours.",
               meta: "Custom quote",
               href: "#cta-checker-flag-1",
-              imageSrc: "https://img.b2bpic.net/free-photo/headlight-lamp-car_1203-2274.jpg",
-              imageAlt: "close up of classic car headlight"
+              imageSrc: "photo://classic VW Type 3 Fastback air cooled engine rebuild",
+              imageAlt: "Classic VW Type 3 air-cooled engine rebuild"
             },
             {
               title: "Carb Tuning",
               description: "Single and dual-carburettor jetting, linkage setup, and synchronization.",
               meta: "From $280",
               href: "#cta-checker-flag-1",
-              imageSrc: "https://img.b2bpic.net/free-photo/portrait-pilot-mechanic-uniform-flying-helmet-repairing-dismantled-airplane-turbine-open-air-museum_613910-5359.jpg",
-              imageAlt: "Portrait of a pilot-mechanic in uniform and flying helmet, repairing the dismantled airplane turbine in an open-air museum."
+              imageSrc: "photo://vintage Volkswagen Beetle twin carburettor engine",
+              imageAlt: "Vintage Volkswagen Beetle twin carb tuning"
             },
             {
               title: "Suspension & Brakes",
               description: "Beam drop, beam narrowing, disc brake upgrades, and complete system overhauls.",
               meta: "From $450",
               href: "#cta-checker-flag-1",
-              imageSrc: "https://img.b2bpic.net/free-photo/high-angle-closeup-shot-white-retro-car-with-beautiful-steering-wheel_181624-26910.jpg",
-              imageAlt: "High angle closeup shot of a white retro car with a beautiful steering wheel"
+              imageSrc: "photo://lowered classic VW Kombi bus beam suspension",
+              imageAlt: "Lowered classic VW Kombi bus suspension work"
             },
             {
               title: "Electrical Conversions",
               description: "Complete rewiring and clean 6V to 12V conversions for modern reliability.",
               meta: "From $650",
               href: "#cta-checker-flag-1",
-              imageSrc: "https://img.b2bpic.net/free-photo/selective-focus-point-headlight-lamp-car_1339-6303.jpg",
-              imageAlt: "Selective focus point on Headlight lamp car"
+              imageSrc: "photo://vintage Volkswagen 6V 12V electrical conversion",
+              imageAlt: "Classic VW electrical system conversion"
             },
             {
               title: "Rust Repair",
               description: "Hand-crafted metalwork, floor pan replacements, and structural body restoration.",
               meta: "Custom quote",
               href: "#cta-checker-flag-1",
-              imageSrc: "https://img.b2bpic.net/free-photo/portrait-middle-age-man-videographer-studio_613910-11063.jpg",
-              imageAlt: "Portrait of middle age man videographer in a studio."
+              imageSrc: "photo://restored classic VW Type 3 Notchback body rust repair",
+              imageAlt: "Classic VW Type 3 Notchback body restoration"
             },
             {
               title: "Roadworthy Prep",
               description: "Comprehensive safety checks and pink slip inspections for NSW registration.",
               meta: "From $120",
               href: "#cta-checker-flag-1",
-              imageSrc: "https://img.b2bpic.net/free-photo/mechanic-servicing-car-engine_1170-1261.jpg",
-              imageAlt: "Mechanic servicing a car engine"
+              imageSrc: "photo://vintage VW Beetle pink slip roadworthy inspection",
+              imageAlt: "Vintage VW Beetle pink slip inspection"
             },
             {
               title: "Parts Sourcing",
               description: "Hunting down rare NOS and hard-to-find components for Type 3, Beetle, and Kombi.",
               meta: "Custom search",
               href: "#cta-checker-flag-1",
-              imageSrc: "https://img.b2bpic.net/free-photo/vertical-headlights-bumper-old-rusty-black-automobile_181624-6360.jpg",
-              imageAlt: "Vertical of the headlights and the bumper of an old rusty black automobile"
+              imageSrc: "photo://rare classic Volkswagen Type 3 NOS parts",
+              imageAlt: "Rare classic Volkswagen Type 3 NOS parts"
             }
           ]}
           viewText="Details"
@@ -133,36 +139,36 @@ export default function HomePage() {
           title="Projects"
           items={[
             {
-              imageSrc: "https://img.b2bpic.net/free-photo/low-angle-shot-interior-car-including-steering-wheel_181624-14989.jpg",
-              imageAlt: "interior view of classic car dashboard"
+              imageSrc: HERO_VW_TYPE3_URL,
+              imageAlt: "Burgundy VW Type 3 Fastback South City Customs build"
             },
             {
-              imageSrc: "https://img.b2bpic.net/free-photo/headlight-lamp-car_74190-1953.jpg",
-              imageAlt: "close up of classic car headlight"
+              imageSrc: "photo://classic VW Type 3 Squareback station wagon",
+              imageAlt: "Classic Volkswagen Type 3 Squareback station wagon"
             },
             {
-              imageSrc: "https://img.b2bpic.net/free-photo/headlight-lamp-car_74190-5331.jpg",
-              imageAlt: "rear tail lights of classic car"
+              imageSrc: "photo://restored 1960s VW Beetle oval window",
+              imageAlt: "Restored 1960s Volkswagen Beetle oval window"
             },
             {
-              imageSrc: "https://img.b2bpic.net/free-photo/interior-red-saloon-black-luxury-sedan-car_114579-5077.jpg",
-              imageAlt: "Interior, red saloon of a black luxury sedan car."
+              imageSrc: "photo://classic VW Kombi T1 split screen bus",
+              imageAlt: "Classic VW Kombi T1 split screen bus"
             },
             {
-              imageSrc: "https://img.b2bpic.net/free-photo/two-metal-drain-strainers-marble_58702-25750.jpg",
-              imageAlt: "Two metal drain strainers on marble"
+              imageSrc: "photo://custom VW Type 3 Notchback air cooled sedan",
+              imageAlt: "Custom VW Type 3 Notchback air-cooled sedan"
             },
             {
-              imageSrc: "https://img.b2bpic.net/free-photo/mechanic-examining-car-with-lamp_1170-1291.jpg",
-              imageAlt: "Mechanic examining a car with lamp"
+              imageSrc: "photo://vintage orange VW Beetle cabriolet convertible",
+              imageAlt: "Vintage orange VW Beetle cabriolet convertible"
             },
             {
-              imageSrc: "https://img.b2bpic.net/free-photo/close-up-man-polishing-shoe_23-2149007466.jpg",
-              imageAlt: "Close up man polishing shoe"
+              imageSrc: "photo://restored seafoam green VW Kombi campervan",
+              imageAlt: "Restored seafoam green VW Kombi campervan"
             },
             {
-              imageSrc: "https://img.b2bpic.net/free-photo/man-engaged-household-tasks-scenery_23-2151741295.jpg",
-              imageAlt: "Man engaged in household tasks scenery"
+              imageSrc: "photo://classic red VW Beetle hot rod air cooled",
+              imageAlt: "Classic red VW Beetle hot rod air-cooled"
             }
           ]}
         />
@@ -177,36 +183,36 @@ export default function HomePage() {
               name: "Liam Hayes",
               role: "1968 Type 3 Fastback owner",
               quote: "Finally found a garage that knows the twin-carb setup on a Type 3 inside out. *Runs like a dream.*",
-              imageSrc: "https://img.b2bpic.net/free-photo/portrait-man-close-up-hard-light_1321-497.jpg",
-              imageAlt: "portrait of a man"
+              imageSrc: "photo://classic VW Type 3 Fastback car owner",
+              imageAlt: "1968 Type 3 Fastback owner"
             },
             {
               name: "Katie Graham",
               role: "1974 VW Beetle owner",
               quote: "Honest advice, fair pricing, and they *converted my 6V electricals* so it starts every single morning.",
-              imageSrc: "https://img.b2bpic.net/free-photo/car-being-taking-care-workshop_23-2149580535.jpg",
-              imageAlt: "female mechanic inspecting a car"
+              imageSrc: "photo://vintage Volkswagen Beetle owner driving",
+              imageAlt: "1974 VW Beetle owner"
             },
             {
               name: "Tyler Carter",
               role: "1966 Split-Screen Kombi owner",
               quote: "They sourced *genuine NOS trim pieces* I thought were impossible to find anywhere in Australia.",
-              imageSrc: "https://img.b2bpic.net/free-photo/young-man-sunglasses-cabriolet_1321-1413.jpg",
-              imageAlt: "man sitting in a cabriolet"
+              imageSrc: "photo://classic VW Kombi split screen bus owner",
+              imageAlt: "1966 Split-Screen Kombi owner"
             },
             {
               name: "Imogen Okafor",
               role: "1971 Type 3 Notchback owner",
               quote: "The only workshop in Sydney I trust with my Notchback. *True old-school mechanics* who care.",
-              imageSrc: "https://img.b2bpic.net/free-photo/mechanic-examining-car-wheel-brake-disc_1170-1332.jpg",
-              imageAlt: "mechanic working on car suspension"
+              imageSrc: "photo://restored VW Type 3 Notchback owner",
+              imageAlt: "1971 Type 3 Notchback owner"
             },
             {
               name: "Owen Price",
               role: "1969 Squareback owner",
               quote: "Sorted out my floor pan rust and *dialled in twin carbs* perfectly. Outstanding workshop craft.",
-              imageSrc: "https://img.b2bpic.net/free-photo/retro-car-parked-grass_158595-1894.jpg",
-              imageAlt: "mechanic working on greasy engine"
+              imageSrc: "photo://vintage VW Squareback owner garage",
+              imageAlt: "1969 Squareback owner"
             }
           ]}
         />
@@ -247,6 +253,10 @@ export default function HomePage() {
           primaryCta={{
             text: "Email the shop",
             href: "mailto:hello@southcitycustoms.com.au"
+          }}
+          secondaryCta={{
+            text: "Call (02) 9555 0192",
+            href: "tel:0295550192"
           }}
         />
       </div>
