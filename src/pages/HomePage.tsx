@@ -58,12 +58,12 @@ export default function HomePage() {
           }}
           photos={[
             {
-              imageSrc: "photo://classic VW Type 3 Squareback garage workshop",
-              imageAlt: "Classic Volkswagen Type 3 in South City Customs garage"
+              imageSrc: "https://img.b2bpic.net/free-photo/close-up-car-engine_1170-1511.jpg",
+              imageAlt: "classic VW Type 3 Squareback garage workshop"
             },
             {
-              imageSrc: "photo://vintage VW Beetle air cooled flat four engine rebuild",
-              imageAlt: "Air-cooled flat-four engine rebuild in progress"
+              imageSrc: "https://img.b2bpic.net/free-photo/male-mechanic-working-auto-repair-shop-car_23-2150376963.jpg",
+              imageAlt: "Male mechanic working in auto repair shop on car"
             }
           ]}
         />
@@ -78,56 +78,56 @@ export default function HomePage() {
               description: "Full teardowns, machining, and precision assemblies for all air-cooled flat-fours.",
               meta: "Custom quote",
               href: "#cta-checker-flag-1",
-              imageSrc: "photo://classic VW Type 3 Fastback air cooled engine rebuild",
-              imageAlt: "Classic VW Type 3 air-cooled engine rebuild"
+              imageSrc: "https://img.b2bpic.net/free-photo/young-blonde-male-tired-disappointed-trying-fix-old-car_181624-2275.jpg",
+              imageAlt: "Young blonde male tired and disappointed trying to fix an old car"
             },
             {
               title: "Carb Tuning",
               description: "Single and dual-carburettor jetting, linkage setup, and synchronization.",
               meta: "From $280",
               href: "#cta-checker-flag-1",
-              imageSrc: "photo://vintage Volkswagen Beetle twin carburettor engine",
-              imageAlt: "Vintage Volkswagen Beetle twin carb tuning"
+              imageSrc: "https://img.b2bpic.net/free-photo/close-up-car-engine_1170-1511.jpg",
+              imageAlt: "vintage Volkswagen Beetle twin carburettor engine"
             },
             {
               title: "Suspension & Brakes",
               description: "Beam drop, beam narrowing, disc brake upgrades, and complete system overhauls.",
               meta: "From $450",
               href: "#cta-checker-flag-1",
-              imageSrc: "photo://lowered classic VW Kombi bus beam suspension",
-              imageAlt: "Lowered classic VW Kombi bus suspension work"
+              imageSrc: "https://img.b2bpic.net/free-photo/close-up-car-engine_1170-1511.jpg",
+              imageAlt: "lowered classic VW Kombi bus beam suspension"
             },
             {
               title: "Electrical Conversions",
               description: "Complete rewiring and clean 6V to 12V conversions for modern reliability.",
               meta: "From $650",
               href: "#cta-checker-flag-1",
-              imageSrc: "photo://vintage Volkswagen 6V 12V electrical conversion",
-              imageAlt: "Classic VW electrical system conversion"
+              imageSrc: "https://img.b2bpic.net/free-photo/close-up-car-engine_1170-1511.jpg",
+              imageAlt: "vintage Volkswagen 6V 12V electrical conversion"
             },
             {
               title: "Rust Repair",
               description: "Hand-crafted metalwork, floor pan replacements, and structural body restoration.",
               meta: "Custom quote",
               href: "#cta-checker-flag-1",
-              imageSrc: "photo://restored classic VW Type 3 Notchback body rust repair",
-              imageAlt: "Classic VW Type 3 Notchback body restoration"
+              imageSrc: "https://img.b2bpic.net/free-photo/close-up-car-engine_1170-1511.jpg",
+              imageAlt: "restored classic VW Type 3 Notchback body rust repair"
             },
             {
               title: "Roadworthy Prep",
               description: "Comprehensive safety checks and pink slip inspections for NSW registration.",
               meta: "From $120",
               href: "#cta-checker-flag-1",
-              imageSrc: "photo://vintage VW Beetle pink slip roadworthy inspection",
-              imageAlt: "Vintage VW Beetle pink slip inspection"
+              imageSrc: "https://img.b2bpic.net/free-photo/close-up-car-engine_1170-1511.jpg",
+              imageAlt: "vintage VW Beetle pink slip roadworthy inspection"
             },
             {
               title: "Parts Sourcing",
               description: "Hunting down rare NOS and hard-to-find components for Type 3, Beetle, and Kombi.",
               meta: "Custom search",
               href: "#cta-checker-flag-1",
-              imageSrc: "photo://rare classic Volkswagen Type 3 NOS parts",
-              imageAlt: "Rare classic Volkswagen Type 3 NOS parts"
+              imageSrc: "https://img.b2bpic.net/free-photo/close-up-car-engine_1170-1511.jpg",
+              imageAlt: "rare classic Volkswagen Type 3 NOS parts"
             }
           ]}
           viewText="Details"
@@ -143,32 +143,32 @@ export default function HomePage() {
               imageAlt: "Burgundy VW Type 3 Fastback South City Customs build"
             },
             {
-              imageSrc: "photo://classic VW Type 3 Squareback station wagon",
-              imageAlt: "Classic Volkswagen Type 3 Squareback station wagon"
+              imageSrc: "https://img.b2bpic.net/free-photo/close-up-car-engine_1170-1511.jpg",
+              imageAlt: "classic VW Type 3 Squareback station wagon"
             },
             {
-              imageSrc: "photo://restored 1960s VW Beetle oval window",
-              imageAlt: "Restored 1960s Volkswagen Beetle oval window"
+              imageSrc: "https://img.b2bpic.net/free-photo/close-up-car-engine_1170-1511.jpg",
+              imageAlt: "restored 1960s VW Beetle oval window"
             },
             {
-              imageSrc: "photo://classic VW Kombi T1 split screen bus",
-              imageAlt: "Classic VW Kombi T1 split screen bus"
+              imageSrc: "https://img.b2bpic.net/free-photo/close-up-car-engine_1170-1511.jpg",
+              imageAlt: "classic VW Kombi T1 split screen bus"
             },
             {
-              imageSrc: "photo://custom VW Type 3 Notchback air cooled sedan",
-              imageAlt: "Custom VW Type 3 Notchback air-cooled sedan"
+              imageSrc: "https://img.b2bpic.net/free-photo/close-up-car-engine_1170-1511.jpg",
+              imageAlt: "custom VW Type 3 Notchback air cooled sedan"
             },
             {
-              imageSrc: "photo://vintage orange VW Beetle cabriolet convertible",
-              imageAlt: "Vintage orange VW Beetle cabriolet convertible"
+              imageSrc: "https://img.b2bpic.net/free-photo/close-up-car-engine_1170-1511.jpg",
+              imageAlt: "vintage orange VW Beetle cabriolet convertible"
             },
             {
-              imageSrc: "photo://restored seafoam green VW Kombi campervan",
-              imageAlt: "Restored seafoam green VW Kombi campervan"
+              imageSrc: "https://img.b2bpic.net/free-photo/close-up-car-engine_1170-1511.jpg",
+              imageAlt: "restored seafoam green VW Kombi campervan"
             },
             {
-              imageSrc: "photo://classic red VW Beetle hot rod air cooled",
-              imageAlt: "Classic red VW Beetle hot rod air-cooled"
+              imageSrc: "https://img.b2bpic.net/free-photo/close-up-car-engine_1170-1511.jpg",
+              imageAlt: "classic red VW Beetle hot rod air cooled"
             }
           ]}
         />
@@ -183,36 +183,36 @@ export default function HomePage() {
               name: "Liam Hayes",
               role: "1968 Type 3 Fastback owner",
               quote: "Finally found a garage that knows the twin-carb setup on a Type 3 inside out. *Runs like a dream.*",
-              imageSrc: "photo://classic VW Type 3 Fastback car owner",
-              imageAlt: "1968 Type 3 Fastback owner"
+              imageSrc: "https://img.b2bpic.net/free-photo/close-up-car-engine_1170-1511.jpg",
+              imageAlt: "classic VW Type 3 Fastback car owner"
             },
             {
               name: "Katie Graham",
               role: "1974 VW Beetle owner",
               quote: "Honest advice, fair pricing, and they *converted my 6V electricals* so it starts every single morning.",
-              imageSrc: "photo://vintage Volkswagen Beetle owner driving",
-              imageAlt: "1974 VW Beetle owner"
+              imageSrc: "https://img.b2bpic.net/free-photo/senior-woman-traveling-by-car-daytime_23-2149034762.jpg",
+              imageAlt: "Senior woman traveling by car in daytime"
             },
             {
               name: "Tyler Carter",
               role: "1966 Split-Screen Kombi owner",
               quote: "They sourced *genuine NOS trim pieces* I thought were impossible to find anywhere in Australia.",
-              imageSrc: "photo://classic VW Kombi split screen bus owner",
-              imageAlt: "1966 Split-Screen Kombi owner"
+              imageSrc: "https://img.b2bpic.net/free-photo/happy-friends-van-long-shot_23-2148653499.jpg",
+              imageAlt: "Happy friends in a van long shot"
             },
             {
               name: "Imogen Okafor",
               role: "1971 Type 3 Notchback owner",
               quote: "The only workshop in Sydney I trust with my Notchback. *True old-school mechanics* who care.",
-              imageSrc: "photo://restored VW Type 3 Notchback owner",
-              imageAlt: "1971 Type 3 Notchback owner"
+              imageSrc: "https://img.b2bpic.net/free-photo/close-up-car-engine_1170-1511.jpg",
+              imageAlt: "restored VW Type 3 Notchback owner"
             },
             {
               name: "Owen Price",
               role: "1969 Squareback owner",
               quote: "Sorted out my floor pan rust and *dialled in twin carbs* perfectly. Outstanding workshop craft.",
-              imageSrc: "photo://vintage VW Squareback owner garage",
-              imageAlt: "1969 Squareback owner"
+              imageSrc: "https://img.b2bpic.net/free-photo/client-vehicle-distributor-checkup_482257-115279.jpg",
+              imageAlt: "Client vehicle distributor checkup"
             }
           ]}
         />
