@@ -6,6 +6,10 @@ import { twMerge } from "tailwind-merge";
 import NickhoRollLabel from "@/components/kit/NickhoRollLabel";
 import NickhoOdometer from "@/components/kit/NickhoOdometer";
 import Media from "@/components/kit/Media";
+import PinstripeFlourish from "@/components/kit/PinstripeFlourish";
+import EnamelBadge from "@/components/kit/EnamelBadge";
+
+const LOGO_BADGE_URL = "https://storage.googleapis.com/webild/users/user_3Mm2znDqcOnmWNNsayzwhIwcnAa/uploaded-1796198969669-q2aqhypo.jpg";
 
 const cn = (...inputs: ClassValue[]) => twMerge(clsx(inputs));
 
@@ -183,15 +187,15 @@ const HeroStatsTakeover = ({
           transition={{ duration: 1.3, ease: expoOut, delay: base }}
           className="relative size-full [--brush:clamp(9rem,15vw,15rem)]"
         >
-          <Media src={imageSrc} alt="" decoding="async" fetchPriority="high" className="absolute inset-0 size-full object-cover lg:brightness-[0.92] lg:grayscale" />
-          <Media ref={colourRef} src={imageSrc} alt="" decoding="async" className="absolute inset-0 hidden size-full object-cover lg:block" />
+          <Media src={imageSrc} alt="" decoding="async" fetchPriority="high" className="absolute inset-0 size-full object-cover brightness-[0.96] contrast-[1.05]" />
+          <Media ref={colourRef} src={imageSrc} alt="" decoding="async" className="absolute inset-0 hidden size-full object-cover lg:block brightness-[1.02] contrast-[1.05]" />
         </motion.div>
       </motion.div>
       {imageAlt && <p className="sr-only">{imageAlt}</p>}
 
       <div
         aria-hidden="true"
-        className="pointer-events-none absolute inset-0 bg-[linear-gradient(90deg,rgb(0_0_0/0.55)_0%,rgb(0_0_0/0.1)_45%,rgb(0_0_0/0.45)_100%),linear-gradient(0deg,rgb(0_0_0/0.55)_0%,transparent_45%)]"
+        className="pointer-events-none absolute inset-0 bg-[linear-gradient(90deg,rgb(0_0_0/0.7)_0%,rgb(0_0_0/0.25)_50%,rgb(0_0_0/0.65)_100%),linear-gradient(0deg,rgb(0_0_0/0.75)_0%,transparent_50%)]"
       />
 
       <div aria-hidden="true" className="pointer-events-none absolute inset-0">
@@ -211,7 +215,29 @@ const HeroStatsTakeover = ({
         <div className="flex-1" />
 
         <div className="relative flex flex-col gap-[2rem] lg:flex-row lg:items-end lg:justify-between">
-          <div className="flex min-w-0 max-w-[36rem] flex-col gap-[1.5rem]">
+          <div className="flex min-w-0 max-w-[38rem] flex-col gap-[1.25rem]">
+            {/* Round South City Customs Badge displayed large in Hero */}
+            <motion.div
+              initial={reduce ? false : { opacity: 0, scale: 0.85 }}
+              animate={{ opacity: 1, scale: 1 }}
+              transition={{ duration: 0.8, ease: expoOut, delay: textAt }}
+              className="flex items-center gap-4 flex-wrap"
+            >
+              <div className="relative p-1 rounded-full bg-gradient-to-tr from-[#ff2a85] via-[#f4efe4] to-[#ff2a85] shadow-2xl">
+                <img
+                  src={LOGO_BADGE_URL}
+                  alt="South City Customs Round Badge"
+                  className="size-20 sm:size-24 lg:size-32 rounded-full object-cover border-2 border-[#161214] shadow-2xl"
+                />
+              </div>
+              <div className="flex flex-col gap-1.5">
+                <EnamelBadge variant="pink">Est. 2014 • Alexandria NSW</EnamelBadge>
+                <EnamelBadge variant="cream">VW Type 3 • Beetle • Kombi</EnamelBadge>
+              </div>
+            </motion.div>
+
+            <PinstripeFlourish className="w-56 h-7 text-[#ff2a85]" />
+
             <h1 aria-label={title} className="text-balance text-[clamp(3rem,1.8rem+4vw,6.5rem)] leading-[1] [overflow-wrap:anywhere]">
               <div aria-hidden="true">
                 {words.map((word, i) => (

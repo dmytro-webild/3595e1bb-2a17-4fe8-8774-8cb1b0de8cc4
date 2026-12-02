@@ -34,10 +34,20 @@ const NavbarYellowTile = ({ brand, logoSrc, navItems, cta, socials = [], menuTex
       <a
         href="#"
         aria-label={brand}
-        className={`fixed left-[var(--gutter)] top-[clamp(1.25rem,2.1vw,1.875rem)] z-[62] flex min-h-[44px] max-w-[45vw] items-center transition-colors duration-300 ${open ? "text-primary-foreground" : "text-deep-foreground mix-blend-difference"}`}
+        className={`fixed left-[var(--gutter)] top-[clamp(1rem,1.8vw,1.5rem)] z-[62] flex min-h-[44px] max-w-[50vw] items-center gap-2.5 transition-colors duration-300`}
       >
         {logoSrc ? (
-          <img src={logoSrc} alt={brand} decoding="async" className={`h-[clamp(1.25rem,1.7vw,1.5rem)] w-auto object-contain ${open ? "" : "invert"}`} />
+          <div className="flex items-center gap-2.5 group">
+            <img
+              src={logoSrc}
+              alt={brand}
+              decoding="async"
+              className="h-[clamp(2.5rem,3.8vw,3.25rem)] w-[clamp(2.5rem,3.8vw,3.25rem)] rounded-full border-2 border-[#ff2a85] object-cover shadow-lg transition-transform duration-300 group-hover:scale-105"
+            />
+            <span className={`hidden sm:inline-block font-[family-name:var(--font-heading)] text-[length:var(--text-h3)] uppercase leading-none tracking-wide ${open ? "text-primary-foreground" : "text-foreground"}`}>
+              {brand}
+            </span>
+          </div>
         ) : (
           <p className="truncate font-[family-name:var(--font-heading)] text-[length:var(--text-h3)] uppercase leading-none pb-[0.2em] -mb-[0.2em]">{brand}</p>
         )}
