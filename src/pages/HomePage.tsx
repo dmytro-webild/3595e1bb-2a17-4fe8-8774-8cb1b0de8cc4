@@ -58,7 +58,7 @@ export default function HomePage() {
           }}
           photos={[
             {
-              imageSrc: "https://img.b2bpic.net/free-photo/repairmen-examining-wheel-structure_23-2147897944.jpg",
+              imageSrc: "https://img.b2bpic.net/free-photo/repairmen-examining-wheel-structure_23-2147897944.jpg?_wi=1",
               imageAlt: "Repairmen examining wheel structure"
             },
             {
@@ -86,7 +86,7 @@ export default function HomePage() {
               description: "Single and dual-carburettor jetting, linkage setup, and synchronization.",
               meta: "From $280",
               href: "#cta-checker-flag-1",
-              imageSrc: "https://img.b2bpic.net/free-photo/repairmen-examining-wheel-structure_23-2147897944.jpg",
+              imageSrc: "https://img.b2bpic.net/free-photo/repairmen-examining-wheel-structure_23-2147897944.jpg?_wi=2",
               imageAlt: "Repairmen examining wheel structure"
             },
             {
@@ -94,7 +94,7 @@ export default function HomePage() {
               description: "Beam drop, beam narrowing, disc brake upgrades, and complete system overhauls.",
               meta: "From $450",
               href: "#cta-checker-flag-1",
-              imageSrc: "https://img.b2bpic.net/free-photo/repairmen-examining-wheel-structure_23-2147897944.jpg",
+              imageSrc: "https://img.b2bpic.net/free-photo/repairmen-examining-wheel-structure_23-2147897944.jpg?_wi=3",
               imageAlt: "Repairmen examining wheel structure"
             },
             {
@@ -102,7 +102,7 @@ export default function HomePage() {
               description: "Complete rewiring and clean 6V to 12V conversions for modern reliability.",
               meta: "From $650",
               href: "#cta-checker-flag-1",
-              imageSrc: "https://img.b2bpic.net/free-photo/repairmen-examining-wheel-structure_23-2147897944.jpg",
+              imageSrc: "https://img.b2bpic.net/free-photo/repairmen-examining-wheel-structure_23-2147897944.jpg?_wi=4",
               imageAlt: "Repairmen examining wheel structure"
             },
             {
@@ -110,7 +110,7 @@ export default function HomePage() {
               description: "Hand-crafted metalwork, floor pan replacements, and structural body restoration.",
               meta: "Custom quote",
               href: "#cta-checker-flag-1",
-              imageSrc: "https://img.b2bpic.net/free-photo/repairmen-examining-wheel-structure_23-2147897944.jpg",
+              imageSrc: "https://img.b2bpic.net/free-photo/repairmen-examining-wheel-structure_23-2147897944.jpg?_wi=5",
               imageAlt: "Repairmen examining wheel structure"
             },
             {
@@ -118,7 +118,7 @@ export default function HomePage() {
               description: "Comprehensive safety checks and pink slip inspections for NSW registration.",
               meta: "From $120",
               href: "#cta-checker-flag-1",
-              imageSrc: "https://img.b2bpic.net/free-photo/repairmen-examining-wheel-structure_23-2147897944.jpg",
+              imageSrc: "https://img.b2bpic.net/free-photo/repairmen-examining-wheel-structure_23-2147897944.jpg?_wi=6",
               imageAlt: "Repairmen examining wheel structure"
             },
             {
@@ -126,7 +126,7 @@ export default function HomePage() {
               description: "Hunting down rare NOS and hard-to-find components for Type 3, Beetle, and Kombi.",
               meta: "Custom search",
               href: "#cta-checker-flag-1",
-              imageSrc: "https://img.b2bpic.net/free-photo/repairmen-examining-wheel-structure_23-2147897944.jpg",
+              imageSrc: "https://img.b2bpic.net/free-photo/repairmen-examining-wheel-structure_23-2147897944.jpg?_wi=7",
               imageAlt: "Repairmen examining wheel structure"
             }
           ]}
@@ -143,31 +143,31 @@ export default function HomePage() {
               imageAlt: "Burgundy VW Type 3 Fastback South City Customs build"
             },
             {
-              imageSrc: "https://img.b2bpic.net/free-photo/repairmen-examining-wheel-structure_23-2147897944.jpg",
+              imageSrc: "https://img.b2bpic.net/free-photo/repairmen-examining-wheel-structure_23-2147897944.jpg?_wi=8",
               imageAlt: "Repairmen examining wheel structure"
             },
             {
-              imageSrc: "https://img.b2bpic.net/free-photo/repairmen-examining-wheel-structure_23-2147897944.jpg",
+              imageSrc: "https://img.b2bpic.net/free-photo/repairmen-examining-wheel-structure_23-2147897944.jpg?_wi=9",
               imageAlt: "Repairmen examining wheel structure"
             },
             {
-              imageSrc: "https://img.b2bpic.net/free-photo/repairmen-examining-wheel-structure_23-2147897944.jpg",
+              imageSrc: "https://img.b2bpic.net/free-photo/repairmen-examining-wheel-structure_23-2147897944.jpg?_wi=10",
               imageAlt: "Repairmen examining wheel structure"
             },
             {
-              imageSrc: "https://img.b2bpic.net/free-photo/repairmen-examining-wheel-structure_23-2147897944.jpg",
+              imageSrc: "https://img.b2bpic.net/free-photo/repairmen-examining-wheel-structure_23-2147897944.jpg?_wi=11",
               imageAlt: "Repairmen examining wheel structure"
             },
             {
-              imageSrc: "https://img.b2bpic.net/free-photo/repairmen-examining-wheel-structure_23-2147897944.jpg",
+              imageSrc: "https://img.b2bpic.net/free-photo/repairmen-examining-wheel-structure_23-2147897944.jpg?_wi=12",
               imageAlt: "Repairmen examining wheel structure"
             },
             {
-              imageSrc: "https://img.b2bpic.net/free-photo/repairmen-examining-wheel-structure_23-2147897944.jpg",
+              imageSrc: "https://img.b2bpic.net/free-photo/repairmen-examining-wheel-structure_23-2147897944.jpg?_wi=13",
               imageAlt: "Repairmen examining wheel structure"
             },
             {
-              imageSrc: "https://img.b2bpic.net/free-photo/repairmen-examining-wheel-structure_23-2147897944.jpg",
+              imageSrc: "https://img.b2bpic.net/free-photo/repairmen-examining-wheel-structure_23-2147897944.jpg?_wi=14",
               imageAlt: "Repairmen examining wheel structure"
             }
           ]}
@@ -183,7 +183,7 @@ export default function HomePage() {
               name: "Liam Hayes",
               role: "1968 Type 3 Fastback owner",
               quote: "Finally found a garage that knows the twin-carb setup on a Type 3 inside out. *Runs like a dream.*",
-              imageSrc: "https://img.b2bpic.net/free-photo/repairmen-examining-wheel-structure_23-2147897944.jpg",
+              imageSrc: "https://img.b2bpic.net/free-photo/repairmen-examining-wheel-structure_23-2147897944.jpg?_wi=15",
               imageAlt: "Repairmen examining wheel structure"
             },
             {
@@ -204,7 +204,7 @@ export default function HomePage() {
               name: "Imogen Okafor",
               role: "1971 Type 3 Notchback owner",
               quote: "The only workshop in Sydney I trust with my Notchback. *True old-school mechanics* who care.",
-              imageSrc: "https://img.b2bpic.net/free-photo/repairmen-examining-wheel-structure_23-2147897944.jpg",
+              imageSrc: "https://img.b2bpic.net/free-photo/repairmen-examining-wheel-structure_23-2147897944.jpg?_wi=16",
               imageAlt: "Repairmen examining wheel structure"
             },
             {
