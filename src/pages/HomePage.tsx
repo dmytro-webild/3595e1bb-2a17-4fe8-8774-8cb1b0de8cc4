@@ -58,8 +58,8 @@ export default function HomePage() {
           }}
           photos={[
             {
-              imageSrc: "https://img.b2bpic.net/free-photo/close-up-car-engine_1170-1511.jpg",
-              imageAlt: "classic VW Type 3 Squareback garage workshop"
+              imageSrc: "https://img.b2bpic.net/free-photo/repairmen-examining-wheel-structure_23-2147897944.jpg",
+              imageAlt: "Repairmen examining wheel structure"
             },
             {
               imageSrc: "https://img.b2bpic.net/free-photo/male-mechanic-working-auto-repair-shop-car_23-2150376963.jpg",
@@ -86,48 +86,48 @@ export default function HomePage() {
               description: "Single and dual-carburettor jetting, linkage setup, and synchronization.",
               meta: "From $280",
               href: "#cta-checker-flag-1",
-              imageSrc: "https://img.b2bpic.net/free-photo/close-up-car-engine_1170-1511.jpg",
-              imageAlt: "vintage Volkswagen Beetle twin carburettor engine"
+              imageSrc: "https://img.b2bpic.net/free-photo/repairmen-examining-wheel-structure_23-2147897944.jpg",
+              imageAlt: "Repairmen examining wheel structure"
             },
             {
               title: "Suspension & Brakes",
               description: "Beam drop, beam narrowing, disc brake upgrades, and complete system overhauls.",
               meta: "From $450",
               href: "#cta-checker-flag-1",
-              imageSrc: "https://img.b2bpic.net/free-photo/close-up-car-engine_1170-1511.jpg",
-              imageAlt: "lowered classic VW Kombi bus beam suspension"
+              imageSrc: "https://img.b2bpic.net/free-photo/repairmen-examining-wheel-structure_23-2147897944.jpg",
+              imageAlt: "Repairmen examining wheel structure"
             },
             {
               title: "Electrical Conversions",
               description: "Complete rewiring and clean 6V to 12V conversions for modern reliability.",
               meta: "From $650",
               href: "#cta-checker-flag-1",
-              imageSrc: "https://img.b2bpic.net/free-photo/close-up-car-engine_1170-1511.jpg",
-              imageAlt: "vintage Volkswagen 6V 12V electrical conversion"
+              imageSrc: "https://img.b2bpic.net/free-photo/repairmen-examining-wheel-structure_23-2147897944.jpg",
+              imageAlt: "Repairmen examining wheel structure"
             },
             {
               title: "Rust Repair",
               description: "Hand-crafted metalwork, floor pan replacements, and structural body restoration.",
               meta: "Custom quote",
               href: "#cta-checker-flag-1",
-              imageSrc: "https://img.b2bpic.net/free-photo/close-up-car-engine_1170-1511.jpg",
-              imageAlt: "restored classic VW Type 3 Notchback body rust repair"
+              imageSrc: "https://img.b2bpic.net/free-photo/repairmen-examining-wheel-structure_23-2147897944.jpg",
+              imageAlt: "Repairmen examining wheel structure"
             },
             {
               title: "Roadworthy Prep",
               description: "Comprehensive safety checks and pink slip inspections for NSW registration.",
               meta: "From $120",
               href: "#cta-checker-flag-1",
-              imageSrc: "https://img.b2bpic.net/free-photo/close-up-car-engine_1170-1511.jpg",
-              imageAlt: "vintage VW Beetle pink slip roadworthy inspection"
+              imageSrc: "https://img.b2bpic.net/free-photo/repairmen-examining-wheel-structure_23-2147897944.jpg",
+              imageAlt: "Repairmen examining wheel structure"
             },
             {
               title: "Parts Sourcing",
               description: "Hunting down rare NOS and hard-to-find components for Type 3, Beetle, and Kombi.",
               meta: "Custom search",
               href: "#cta-checker-flag-1",
-              imageSrc: "https://img.b2bpic.net/free-photo/close-up-car-engine_1170-1511.jpg",
-              imageAlt: "rare classic Volkswagen Type 3 NOS parts"
+              imageSrc: "https://img.b2bpic.net/free-photo/repairmen-examining-wheel-structure_23-2147897944.jpg",
+              imageAlt: "Repairmen examining wheel structure"
             }
           ]}
           viewText="Details"
@@ -143,32 +143,32 @@ export default function HomePage() {
               imageAlt: "Burgundy VW Type 3 Fastback South City Customs build"
             },
             {
-              imageSrc: "https://img.b2bpic.net/free-photo/close-up-car-engine_1170-1511.jpg",
-              imageAlt: "classic VW Type 3 Squareback station wagon"
+              imageSrc: "https://img.b2bpic.net/free-photo/repairmen-examining-wheel-structure_23-2147897944.jpg",
+              imageAlt: "Repairmen examining wheel structure"
             },
             {
-              imageSrc: "https://img.b2bpic.net/free-photo/close-up-car-engine_1170-1511.jpg",
-              imageAlt: "restored 1960s VW Beetle oval window"
+              imageSrc: "https://img.b2bpic.net/free-photo/repairmen-examining-wheel-structure_23-2147897944.jpg",
+              imageAlt: "Repairmen examining wheel structure"
             },
             {
-              imageSrc: "https://img.b2bpic.net/free-photo/close-up-car-engine_1170-1511.jpg",
-              imageAlt: "classic VW Kombi T1 split screen bus"
+              imageSrc: "https://img.b2bpic.net/free-photo/repairmen-examining-wheel-structure_23-2147897944.jpg",
+              imageAlt: "Repairmen examining wheel structure"
             },
             {
-              imageSrc: "https://img.b2bpic.net/free-photo/close-up-car-engine_1170-1511.jpg",
-              imageAlt: "custom VW Type 3 Notchback air cooled sedan"
+              imageSrc: "https://img.b2bpic.net/free-photo/repairmen-examining-wheel-structure_23-2147897944.jpg",
+              imageAlt: "Repairmen examining wheel structure"
             },
             {
-              imageSrc: "https://img.b2bpic.net/free-photo/close-up-car-engine_1170-1511.jpg",
-              imageAlt: "vintage orange VW Beetle cabriolet convertible"
+              imageSrc: "https://img.b2bpic.net/free-photo/repairmen-examining-wheel-structure_23-2147897944.jpg",
+              imageAlt: "Repairmen examining wheel structure"
             },
             {
-              imageSrc: "https://img.b2bpic.net/free-photo/close-up-car-engine_1170-1511.jpg",
-              imageAlt: "restored seafoam green VW Kombi campervan"
+              imageSrc: "https://img.b2bpic.net/free-photo/repairmen-examining-wheel-structure_23-2147897944.jpg",
+              imageAlt: "Repairmen examining wheel structure"
             },
             {
-              imageSrc: "https://img.b2bpic.net/free-photo/close-up-car-engine_1170-1511.jpg",
-              imageAlt: "classic red VW Beetle hot rod air cooled"
+              imageSrc: "https://img.b2bpic.net/free-photo/repairmen-examining-wheel-structure_23-2147897944.jpg",
+              imageAlt: "Repairmen examining wheel structure"
             }
           ]}
         />
@@ -183,8 +183,8 @@ export default function HomePage() {
               name: "Liam Hayes",
               role: "1968 Type 3 Fastback owner",
               quote: "Finally found a garage that knows the twin-carb setup on a Type 3 inside out. *Runs like a dream.*",
-              imageSrc: "https://img.b2bpic.net/free-photo/close-up-car-engine_1170-1511.jpg",
-              imageAlt: "classic VW Type 3 Fastback car owner"
+              imageSrc: "https://img.b2bpic.net/free-photo/repairmen-examining-wheel-structure_23-2147897944.jpg",
+              imageAlt: "Repairmen examining wheel structure"
             },
             {
               name: "Katie Graham",
@@ -204,8 +204,8 @@ export default function HomePage() {
               name: "Imogen Okafor",
               role: "1971 Type 3 Notchback owner",
               quote: "The only workshop in Sydney I trust with my Notchback. *True old-school mechanics* who care.",
-              imageSrc: "https://img.b2bpic.net/free-photo/close-up-car-engine_1170-1511.jpg",
-              imageAlt: "restored VW Type 3 Notchback owner"
+              imageSrc: "https://img.b2bpic.net/free-photo/repairmen-examining-wheel-structure_23-2147897944.jpg",
+              imageAlt: "Repairmen examining wheel structure"
             },
             {
               name: "Owen Price",
