@@ -187,15 +187,15 @@ const HeroStatsTakeover = ({
           transition={{ duration: 1.3, ease: expoOut, delay: base }}
           className="relative size-full [--brush:clamp(9rem,15vw,15rem)]"
         >
-          <Media src={imageSrc} alt="" decoding="async" fetchPriority="high" className="absolute inset-0 size-full object-cover brightness-[0.96] contrast-[1.05]" />
-          <Media ref={colourRef} src={imageSrc} alt="" decoding="async" className="absolute inset-0 hidden size-full object-cover lg:block brightness-[1.02] contrast-[1.05]" />
+          <Media src={imageSrc} alt="" decoding="async" fetchPriority="high" className="absolute inset-0 size-full object-cover object-center lg:object-[center_35%] brightness-[1.02] contrast-[1.08] saturate-[1.05]" />
+          <Media ref={colourRef} src={imageSrc} alt="" decoding="async" className="absolute inset-0 hidden size-full object-cover object-center lg:object-[center_35%] lg:block brightness-[1.05] contrast-[1.08] saturate-[1.08]" />
         </motion.div>
       </motion.div>
       {imageAlt && <p className="sr-only">{imageAlt}</p>}
 
       <div
         aria-hidden="true"
-        className="pointer-events-none absolute inset-0 bg-[linear-gradient(90deg,rgb(0_0_0/0.7)_0%,rgb(0_0_0/0.25)_50%,rgb(0_0_0/0.65)_100%),linear-gradient(0deg,rgb(0_0_0/0.75)_0%,transparent_50%)]"
+        className="pointer-events-none absolute inset-0 bg-[radial-gradient(ellipse_at_70%_40%,rgba(255,42,133,0.12),transparent_65%),linear-gradient(90deg,rgba(14,12,13,0.88)_0%,rgba(14,12,13,0.5)_45%,rgba(14,12,13,0.25)_100%),linear-gradient(0deg,rgba(14,12,13,0.85)_0%,transparent_60%)]"
       />
 
       <div aria-hidden="true" className="pointer-events-none absolute inset-0">

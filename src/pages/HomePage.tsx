@@ -58,12 +58,12 @@ export default function HomePage() {
           }}
           photos={[
             {
-              imageSrc: "https://img.b2bpic.net/free-photo/repairmen-examining-wheel-structure_23-2147897944.jpg?_wi=1",
-              imageAlt: "Repairmen examining wheel structure"
+              imageSrc: HERO_VW_TYPE3_URL,
+              imageAlt: "Burgundy VW Type 3 Fastback classic air-cooled car at South City Customs"
             },
             {
-              imageSrc: "https://img.b2bpic.net/free-photo/male-mechanic-working-auto-repair-shop-car_23-2150376963.jpg",
-              imageAlt: "Male mechanic working in auto repair shop on car"
+              imageSrc: "photo://classic air cooled volkswagen beetle engine restoration workshop",
+              imageAlt: "Master mechanic tuning a classic VW air-cooled engine"
             }
           ]}
         />
@@ -78,56 +78,56 @@ export default function HomePage() {
               description: "Full teardowns, machining, and precision assemblies for all air-cooled flat-fours.",
               meta: "Custom quote",
               href: "#cta-checker-flag-1",
-              imageSrc: "https://img.b2bpic.net/free-photo/young-blonde-male-tired-disappointed-trying-fix-old-car_181624-2275.jpg",
-              imageAlt: "Young blonde male tired and disappointed trying to fix an old car"
+              imageSrc: "photo://classic air cooled volkswagen flat four engine rebuild",
+              imageAlt: "Classic air-cooled Volkswagen engine rebuild"
             },
             {
               title: "Carb Tuning",
               description: "Single and dual-carburettor jetting, linkage setup, and synchronization.",
               meta: "From $280",
               href: "#cta-checker-flag-1",
-              imageSrc: "https://img.b2bpic.net/free-photo/repairmen-examining-wheel-structure_23-2147897944.jpg?_wi=2",
-              imageAlt: "Repairmen examining wheel structure"
+              imageSrc: "photo://vintage volkswagen dual carburetor engine tuning",
+              imageAlt: "Vintage Volkswagen dual carburetor setup"
             },
             {
               title: "Suspension & Brakes",
               description: "Beam drop, beam narrowing, disc brake upgrades, and complete system overhauls.",
               meta: "From $450",
               href: "#cta-checker-flag-1",
-              imageSrc: "https://img.b2bpic.net/free-photo/repairmen-examining-wheel-structure_23-2147897944.jpg?_wi=3",
-              imageAlt: "Repairmen examining wheel structure"
+              imageSrc: "photo://lowered classic volkswagen beetle front beam suspension",
+              imageAlt: "Lowered classic Volkswagen front suspension"
             },
             {
               title: "Electrical Conversions",
               description: "Complete rewiring and clean 6V to 12V conversions for modern reliability.",
               meta: "From $650",
               href: "#cta-checker-flag-1",
-              imageSrc: "https://img.b2bpic.net/free-photo/repairmen-examining-wheel-structure_23-2147897944.jpg?_wi=4",
-              imageAlt: "Repairmen examining wheel structure"
+              imageSrc: "photo://vintage volkswagen beetle dashboard gauges wiring",
+              imageAlt: "Vintage Volkswagen electrical system conversion"
             },
             {
               title: "Rust Repair",
               description: "Hand-crafted metalwork, floor pan replacements, and structural body restoration.",
               meta: "Custom quote",
               href: "#cta-checker-flag-1",
-              imageSrc: "https://img.b2bpic.net/free-photo/repairmen-examining-wheel-structure_23-2147897944.jpg?_wi=5",
-              imageAlt: "Repairmen examining wheel structure"
+              imageSrc: "photo://classic volkswagen body metal rust repair workshop",
+              imageAlt: "Classic Volkswagen metal rust restoration"
             },
             {
               title: "Roadworthy Prep",
               description: "Comprehensive safety checks and pink slip inspections for NSW registration.",
               meta: "From $120",
               href: "#cta-checker-flag-1",
-              imageSrc: "https://img.b2bpic.net/free-photo/repairmen-examining-wheel-structure_23-2147897944.jpg?_wi=6",
-              imageAlt: "Repairmen examining wheel structure"
+              imageSrc: "photo://classic volkswagen beetle pink slip inspection",
+              imageAlt: "Classic VW roadworthy safety inspection"
             },
             {
               title: "Parts Sourcing",
               description: "Hunting down rare NOS and hard-to-find components for Type 3, Beetle, and Kombi.",
               meta: "Custom search",
               href: "#cta-checker-flag-1",
-              imageSrc: "https://img.b2bpic.net/free-photo/repairmen-examining-wheel-structure_23-2147897944.jpg?_wi=7",
-              imageAlt: "Repairmen examining wheel structure"
+              imageSrc: "photo://rare vintage volkswagen nos parts type 3 beetle",
+              imageAlt: "Rare NOS vintage Volkswagen spare parts"
             }
           ]}
           viewText="Details"
@@ -143,32 +143,32 @@ export default function HomePage() {
               imageAlt: "Burgundy VW Type 3 Fastback South City Customs build"
             },
             {
-              imageSrc: "https://img.b2bpic.net/free-photo/repairmen-examining-wheel-structure_23-2147897944.jpg?_wi=8",
-              imageAlt: "Repairmen examining wheel structure"
+              imageSrc: "photo://classic seafoam green split screen volkswagen kombi bus",
+              imageAlt: "Restored vintage seafoam green Split-Screen VW Kombi bus"
             },
             {
-              imageSrc: "https://img.b2bpic.net/free-photo/repairmen-examining-wheel-structure_23-2147897944.jpg?_wi=9",
-              imageAlt: "Repairmen examining wheel structure"
+              imageSrc: "photo://vintage orange volkswagen beetle classic custom",
+              imageAlt: "Custom vintage orange VW Beetle build"
             },
             {
-              imageSrc: "https://img.b2bpic.net/free-photo/repairmen-examining-wheel-structure_23-2147897944.jpg?_wi=10",
-              imageAlt: "Repairmen examining wheel structure"
+              imageSrc: "photo://classic blue volkswagen type 3 squareback wagon",
+              imageAlt: "Classic navy blue VW Type 3 Squareback wagon"
             },
             {
-              imageSrc: "https://img.b2bpic.net/free-photo/repairmen-examining-wheel-structure_23-2147897944.jpg?_wi=11",
-              imageAlt: "Repairmen examining wheel structure"
+              imageSrc: "photo://vintage red volkswagen type 3 notchback coupe",
+              imageAlt: "Restored red VW Type 3 Notchback coupe"
             },
             {
-              imageSrc: "https://img.b2bpic.net/free-photo/repairmen-examining-wheel-structure_23-2147897944.jpg?_wi=12",
-              imageAlt: "Repairmen examining wheel structure"
+              imageSrc: "photo://restored classic white volkswagen beetle vintage garage",
+              imageAlt: "Restored classic white VW Beetle"
             },
             {
-              imageSrc: "https://img.b2bpic.net/free-photo/repairmen-examining-wheel-structure_23-2147897944.jpg?_wi=13",
-              imageAlt: "Repairmen examining wheel structure"
+              imageSrc: "photo://custom vintage volkswagen kombi camper bus",
+              imageAlt: "Custom vintage VW Kombi camper bus"
             },
             {
-              imageSrc: "https://img.b2bpic.net/free-photo/repairmen-examining-wheel-structure_23-2147897944.jpg?_wi=14",
-              imageAlt: "Repairmen examining wheel structure"
+              imageSrc: "photo://classic burgundy volkswagen type 3 fastback side profile",
+              imageAlt: "Classic burgundy VW Type 3 Fastback side profile"
             }
           ]}
         />
@@ -183,36 +183,36 @@ export default function HomePage() {
               name: "Liam Hayes",
               role: "1968 Type 3 Fastback owner",
               quote: "Finally found a garage that knows the twin-carb setup on a Type 3 inside out. *Runs like a dream.*",
-              imageSrc: "https://img.b2bpic.net/free-photo/repairmen-examining-wheel-structure_23-2147897944.jpg?_wi=15",
-              imageAlt: "Repairmen examining wheel structure"
+              imageSrc: HERO_VW_TYPE3_URL,
+              imageAlt: "Burgundy VW Type 3 Fastback owner"
             },
             {
               name: "Katie Graham",
               role: "1974 VW Beetle owner",
               quote: "Honest advice, fair pricing, and they *converted my 6V electricals* so it starts every single morning.",
-              imageSrc: "https://img.b2bpic.net/free-photo/senior-woman-traveling-by-car-daytime_23-2149034762.jpg",
-              imageAlt: "Senior woman traveling by car in daytime"
+              imageSrc: "photo://happy owner of classic volkswagen beetle",
+              imageAlt: "Happy owner of classic VW Beetle"
             },
             {
               name: "Tyler Carter",
               role: "1966 Split-Screen Kombi owner",
               quote: "They sourced *genuine NOS trim pieces* I thought were impossible to find anywhere in Australia.",
-              imageSrc: "https://img.b2bpic.net/free-photo/happy-friends-van-long-shot_23-2148653499.jpg",
-              imageAlt: "Happy friends in a van long shot"
+              imageSrc: "photo://classic volkswagen split screen kombi owner",
+              imageAlt: "Classic VW Split-Screen Kombi owner"
             },
             {
               name: "Imogen Okafor",
               role: "1971 Type 3 Notchback owner",
               quote: "The only workshop in Sydney I trust with my Notchback. *True old-school mechanics* who care.",
-              imageSrc: "https://img.b2bpic.net/free-photo/repairmen-examining-wheel-structure_23-2147897944.jpg?_wi=16",
-              imageAlt: "Repairmen examining wheel structure"
+              imageSrc: "photo://classic volkswagen type 3 notchback owner",
+              imageAlt: "Classic VW Type 3 Notchback owner"
             },
             {
               name: "Owen Price",
               role: "1969 Squareback owner",
               quote: "Sorted out my floor pan rust and *dialled in twin carbs* perfectly. Outstanding workshop craft.",
-              imageSrc: "https://img.b2bpic.net/free-photo/client-vehicle-distributor-checkup_482257-115279.jpg",
-              imageAlt: "Client vehicle distributor checkup"
+              imageSrc: "photo://classic volkswagen type 3 squareback owner",
+              imageAlt: "Classic VW Type 3 Squareback owner"
             }
           ]}
         />
